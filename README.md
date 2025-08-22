@@ -1,0 +1,2 @@
+# HexRift
+The hexagon game
