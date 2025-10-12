@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://ch0mvf06v3l6y"]
+
+[ext_resource type="PackedScene" uid="uid://b30g6wuber5ue" path="res://Scenes/Map/HexWorld3D.tscn" id="1_bo1nx"]
+[ext_resource type="PackedScene" uid="uid://buvewfhjplsq3" path="res://Scenes/Map/HexGrid2D.tscn" id="2_8gbba"]
+
+[node name="main" type="Node3D"]
+
+[node name="HexWorld3D" parent="." instance=ExtResource("1_bo1nx")]
+hex_grid_2D = NodePath("../HexGrid2D")
+
+[node name="HexGrid2D" parent="." instance=ExtResource("2_8gbba")]

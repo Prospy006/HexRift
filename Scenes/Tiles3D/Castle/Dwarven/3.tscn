@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://rgud1i507beb"]
+
+[node name="Castle3" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]

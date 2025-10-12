@@ -1,0 +1,41 @@
+[gd_scene load_steps=9 format=4 uid="uid://buvewfhjplsq3"]
+
+[ext_resource type="Script" uid="uid://blklfgsq18v2" path="res://Scripts/Maps/Elevation2D/layer_0.gd" id="1_0f5s1"]
+[ext_resource type="TileSet" uid="uid://cheyaadsugqgg" path="res://Resources/Tileset/HexGrid2D.tres" id="1_6jbke"]
+[ext_resource type="Script" uid="uid://dau2y1x33n6am" path="res://Scripts/Maps/Elevation2D/layer_1.gd" id="2_anhei"]
+[ext_resource type="Script" uid="uid://by7kkyeib3pyq" path="res://Scripts/Maps/Elevation2D/layer_2.gd" id="4_325ct"]
+[ext_resource type="Script" uid="uid://cvderx50bkhc5" path="res://Scripts/Maps/Elevation2D/layer_3.gd" id="5_yhde6"]
+[ext_resource type="Script" uid="uid://cqkhjn1c6rm45" path="res://Scripts/Maps/Elevation2D/layer_4.gd" id="6_nl8fu"]
+[ext_resource type="Script" uid="uid://2khhr5qxphjm" path="res://Scripts/Maps/Elevation2D/layer_5.gd" id="7_510ri"]
+[ext_resource type="Script" uid="uid://5qlgy3jya2ol" path="res://Scripts/Maps/Elevation2D/layer_6.gd" id="8_isndj"]
+
+[node name="HexGrid2D" type="Node2D"]
+
+[node name="Layer0" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAD/////AAAAAAAAAAAAAP7/AAAAAAAAAAAAAP//AAAAAAAAAAABAAAAAAAAAAAAAAABAP//AAAAAAAAAAACAAAAAAA8AAYAAAACAP//AAA8AAYAAAACAP7/AAA8AAYAAAABAP3/AAA8AAYAAAAAAP3/AAA8AAYAAAABAP7/AAAdAA0AAAAAAAAAAAAdAA0AAAAAAAEAAABzABIAAAABAAEAAABzABIAAAADAAAAAABbAA0AAAACAAEAAABbAA0AAAD//wEAAAAWAB8AAAD//wAAAAAWAB8AAAD///7/AAAWAB8AAAADAP//AAAWAB8AAAD///3/AAAWAB8AAAA=")
+tile_set = ExtResource("1_6jbke")
+script = ExtResource("1_0f5s1")
+
+[node name="Layer1" type="TileMapLayer" parent="."]
+tile_set = ExtResource("1_6jbke")
+script = ExtResource("2_anhei")
+
+[node name="Layer2" type="TileMapLayer" parent="."]
+tile_set = ExtResource("1_6jbke")
+script = ExtResource("4_325ct")
+
+[node name="Layer3" type="TileMapLayer" parent="."]
+tile_set = ExtResource("1_6jbke")
+script = ExtResource("5_yhde6")
+
+[node name="Layer4" type="TileMapLayer" parent="."]
+tile_set = ExtResource("1_6jbke")
+script = ExtResource("6_nl8fu")
+
+[node name="Layer5" type="TileMapLayer" parent="."]
+tile_set = ExtResource("1_6jbke")
+script = ExtResource("7_510ri")
+
+[node name="Layer6" type="TileMapLayer" parent="."]
+tile_set = ExtResource("1_6jbke")
+script = ExtResource("8_isndj")

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://b30g6wuber5ue"]
+
+[ext_resource type="Script" uid="uid://c4u7fotlqqbg2" path="res://Scripts/Maps/HexMapper.gd" id="1_l6r31"]
+
+[node name="HexWorld3D" type="Node3D"]
+script = ExtResource("1_l6r31")

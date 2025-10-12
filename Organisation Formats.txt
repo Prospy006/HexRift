@@ -1,0 +1,4 @@
+Assets - Stores raw data files such as .pngs, .blend files, .oggs, etc.
+Resources - Files which import raw files, format and return them as .tres files.
+Scenes - Stores .tscn files, which use .tres files, and occasionaly raw files.
+Scripts - Stores .gd files and other files which contribute to the functionality of the game.
